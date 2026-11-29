@@ -1,0 +1,5 @@
+IMPORTANT:
+1. K was assumed to be the final digit of roll number 251730286 (K=6). If your instructor assigned a different K, update Box.asm and the K values in README.md / REPORT_TEMPLATE.md.
+2. Official simulator test screenshots cannot be generated without the Nand2Tetris tools and official test files. Run the five .tst files yourself and paste screenshots into your report.
+3. Pong.asm is not included; use the official Pong.asm from the Nand2Tetris project when testing the assembler.
+4. The assembler writes symbols.txt. The report template is not yet a final evidence report; complete the screenshot sections before submission.

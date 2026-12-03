@@ -1,5 +1,0 @@
-IMPORTANT:
-1. K is the last TWO digits of roll number 251730286, so K=86. Box starts at row 86, and K mod 3 = 2. If your instructor defines K differently, follow the instructor's definition.
-2. Official simulator test screenshots cannot be generated without the Nand2Tetris tools and official test files. Run the five .tst files yourself and paste screenshots into your report.
-3. Pong.asm is not included; use the official Pong.asm from the Nand2Tetris project when testing the assembler.
-4. For K mod 3 = 2, the assembler warns if a label is defined more than once. Complete the report with your own simulator screenshots before submission.
